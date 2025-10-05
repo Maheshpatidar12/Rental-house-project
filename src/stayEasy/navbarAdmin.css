@@ -1,0 +1,160 @@
+/* General Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f19b1b; /* Deep blue gradient */
+  background: linear-gradient(90deg, #f6bd5a, #1e3c72);
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Logo */
+.logo {
+  height: 45px;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Links Container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Navbar Links */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  transition: background 0.3s ease, color 0.3s ease;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Admin Dropdown Container */
+.admin-dropdown {
+  position: relative;
+}
+
+/* Admin Button */
+.admin-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.admin-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background: white;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  overflow: hidden;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  z-index: 999;
+}
+
+/* Dropdown Buttons */
+.dropdown-menu button {
+  background: none;
+  border: none;
+  padding: 10px 15px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: background 0.3s ease;
+}
+
+.dropdown-menu button:hover {
+  background: #f0f0f0;
+}
+
+/* Page Content */
+.content {
+  padding: 20px;
+}
+/* Common Button Styles */
+.dropdown-menu button {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  margin: 4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+/* Add House Button */
+.dropdown-menu button.add-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.dropdown-menu button.add-btn:hover {
+  background-color: #45a049;
+}
+
+/* Edit House Button */
+.dropdown-menu button.edit-btn {
+  background-color: #ff9800;
+  color: white;
+}
+
+.dropdown-menu button.edit-btn:hover {
+  background-color: #e68900;
+}
+
+/* Delete House Button */
+.dropdown-menu button.delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.dropdown-menu button.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .dropdown-menu {
+    position: relative;
+    top: 0;
+    right: 0;
+    box-shadow: none;
+  }
+}

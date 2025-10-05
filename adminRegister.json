@@ -1,0 +1,19 @@
+{
+  "admins": [
+    {
+      "id": "da47",
+      "username": "mahesh",
+      "password": "mahesh12"
+    },
+    {
+      "id": "22c5",
+      "username": "rahul",
+      "password": "rahul12"
+    },
+    {
+      "id": "6117",
+      "username": "Sanvaliya",
+      "password": "12345"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+.aboutContainer {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: #fafafa;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 15px;
+}
+
+.tagline {
+  font-size: 18px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.section,
+.sectionAlt {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.sectionAlt {
+  background: #f1f9ff;
+  border-radius: 10px;
+}
+
+.section h2,
+.sectionAlt h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  font-size: 16px;
+}
+
+.list li {
+  margin: 8px 0;
+}
+
+/* TEAM SECTION */
+.teamSection {
+  background: #fff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.teamGrid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.teamCard {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  transition: transform 0.2s ease;
+}
+
+.teamCard:hover {
+  transform: translateY(-5px);
+}
+
+.teamImage {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 3px solid #007bff;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: #007bff;
+  color: white;
+}
+
